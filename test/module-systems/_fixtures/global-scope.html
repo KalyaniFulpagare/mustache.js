@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <title>Global Scope Test</title>
   <script src='../../../mustache.js'></script>
 </head>
-<body>Text content to be overwritten<body>
+<body>Text content to be overwritten</body>
 <script>
   document.body.textContent = Mustache.render(
     '{{title}} spends {{calc}}',
