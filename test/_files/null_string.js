@@ -5,6 +5,6 @@
   value: null,
   undef: undefined,
   numeric: function () {
-    return NaN;
+    return Number.NaN;
   }
 });
