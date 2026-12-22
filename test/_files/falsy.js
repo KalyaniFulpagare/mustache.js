@@ -4,5 +4,5 @@
   'zero': 0,
   'null': null,
   'undefined': undefined,
-  'NaN': 0/0
+  'NaN': NaN
 });
