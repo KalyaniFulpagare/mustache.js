@@ -5,6 +5,6 @@
 		[0, 'zero'],
 		[null, 'null'],
 		[undefined, 'undefined'],
-		[0/0, 'NaN']
+		[NaN, 'NaN']
   ]
 });
